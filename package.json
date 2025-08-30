@@ -1,0 +1,7 @@
+{
+  "name": "@arokettu/all-packages",
+  "description": "All my packages",
+  "dependencies": {
+    "sass-hsv": "*"
+  }
+}
